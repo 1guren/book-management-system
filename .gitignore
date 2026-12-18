@@ -1,0 +1,17 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Generated files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
+.vscode/
