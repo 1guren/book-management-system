@@ -416,4 +416,4 @@ Shelfwise aims to deliver a functional, organized, and maintainable Book Managem
 
 ### Merge Conflict Demonstration
 
-Exercise status: PENDING
+
