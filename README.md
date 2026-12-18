@@ -383,4 +383,6 @@ To deliver a functional, organized, and maintainable Book Management System whil
 
 **Shelfwise — Every Book Has a Place.**
 
-Exercise status: Version B — Proposed by Member B.
+### Merge Conflict Demonstration
+
+Exercise status: Successfully resolved — both proposed changes were reviewed and reconciled by the team.
